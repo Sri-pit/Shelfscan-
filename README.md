@@ -392,3 +392,12 @@ For issues:
 **Version**: 1.0.0  
 **Last Updated**: February 2026  
 **Status**: Production Ready ✅
+
+
+## Model Weights
+
+Download YOLOv8 weights manually from:
+https://github.com/ultralytics/assets/releases/
+
+Place them inside:
+models/yolov8/
