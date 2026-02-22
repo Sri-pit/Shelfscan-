@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+app.log
+
+# Data directories
+data/uploads/*
+data/covers/*
+data/temp/*
+!data/uploads/.gitkeep
+!data/covers/.gitkeep
+!data/temp/.gitkeep
+
+# Models (large files)
+models/yolov8/*.pt
+models/easyocr/*
+!models/yolov8/.gitkeep
+!models/easyocr/.gitkeep
+
+# Environment variables
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Database
+*.db
+*.sqlite3
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+temp/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# PaddleOCR
+.paddleocr/
+
+# Cache
+.cache/
+*.cache
+
+# Compiled files
+*.pyc
+*.pyo
+
+# Distribution / packaging
+*.whl
+
+*.pt
+models/
+yolov8*.pt
